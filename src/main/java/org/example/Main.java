@@ -156,11 +156,12 @@ class BookingSystem {
 
             System.out.print("Masukkan jumlah tiket: ");
             int ticketCount = scanner.nextInt();
-
+            System.out.println("terimakasih");
             Flight flight = new Flight(destination);
             if (flight.getPrice() == 0) {
                 System.out.println("Tujuan tidak tersedia!");
                 return;
+
             }
 
             Passenger passenger = new Passenger(name);
